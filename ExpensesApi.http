@@ -1,0 +1,16 @@
+@expenses_api_HostAddress = http://localhost:5046
+
+GET {{expenses_api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+POST {{expenses_api_HostAddress}}/transactions
+Content-Type: application/json
+
+{
+    "name":"test",
+    "type": "Income",
+    "amount": 123
+}
+
